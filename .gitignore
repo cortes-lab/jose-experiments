@@ -1,0 +1,109 @@
+# ============================================================
+# Heavy / binary files — keep the repo lean
+# ============================================================
+
+# Images
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.bmp
+*.tiff
+*.tif
+*.svg
+*.ico
+*.webp
+
+# PDFs and documents
+*.pdf
+*.doc
+*.docx
+*.ppt
+*.pptx
+*.xls
+*.xlsx
+
+# HTML exports (often large notebook conversions)
+*.html
+
+# Data files
+*.csv
+*.tsv
+*.parquet
+*.feather
+*.hdf5
+*.h5
+*.mat
+*.npy
+*.npz
+*.pkl
+*.pickle
+*.sav
+*.edf
+*.bdf
+*.fif
+*.set
+*.fdt
+*.vhdr
+*.vmrk
+*.eeg
+
+# Archives
+*.zip
+*.tar
+*.tar.gz
+*.gz
+*.rar
+*.7z
+
+# Video / audio
+*.mp4
+*.avi
+*.mov
+*.wav
+*.mp3
+
+# ============================================================
+# Python
+# ============================================================
+__pycache__/
+*.py[cod]
+*.egg-info/
+*.egg
+dist/
+build/
+.eggs/
+*.so
+.venv/
+venv/
+env/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# ============================================================
+# MATLAB
+# ============================================================
+*.asv
+*.mex*
+*.mlappinstall
+*.mlpkginstall
+slprj/
+octave-workspace
+
+# ============================================================
+# OS junk
+# ============================================================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ============================================================
+# IDE
+# ============================================================
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
